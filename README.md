@@ -4,13 +4,15 @@
 
 Démo jouable du jeu d'horreur 3D à la première personne **SCRIMINS : LA DERNIÈRE VISITE**, empaquetée en application Windows autonome à partir du jeu HTML d'origine.
 
+**Version actuelle : 2.0.0 « L'USINE »**
+
 > Explorez l'ancien complexe MondoMôme, échappez aux Scrimins et résolvez l'enquête.
 
 ## Téléchargement
 
 L'exécutable se trouve dans les [releases](../../releases/latest) du dépôt :
 
-**`SCRIMINS-La-Derniere-Visite.exe`** (~129 Mo)
+**`SCRIMINS-La-Derniere-Visite.exe`** (~130 Mo)
 
 - Windows 10 / 11, 64 bits.
 - Aucune installation : double-cliquez sur le fichier `.exe`.
