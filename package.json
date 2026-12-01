@@ -1,7 +1,7 @@
 {
   "name": "scrimins-la-derniere-visite",
   "version": "2.0.0",
-  "description": "SCRIMINS : LA DERNIÈRE VISITE — Démo jouable (version bureau Windows)",
+  "description": "SCRIMINS : LA DERNIERE VISITE - Demo jouable (version bureau Windows)",
   "main": "main.js",
   "author": "Auteur original de SCRIMINS",
   "license": "UNLICENSED",
@@ -16,11 +16,8 @@
   },
   "build": {
     "appId": "com.scrimins.dernierevisite",
-    "toolsets": {
-      "nsis": "1.2.1"
-    },
     "productName": "SCRIMINS - La Derniere Visite",
-    "copyright": "© Auteur original de SCRIMINS",
+    "copyright": "Auteur original de SCRIMINS",
     "directories": {
       "output": "dist",
       "buildResources": "build"
